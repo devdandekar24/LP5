@@ -1,0 +1,8 @@
+dl.zip
+tfenv/
+*.exe
+.vscode/
+__pycache__/
+*.pyc
+OpenMP_Intro.pdf
+*.csv
